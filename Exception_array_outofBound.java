@@ -1,0 +1,17 @@
+import java.util.Scanner;
+public class Exception_array_outofBound {
+    public static void main(String[] args) {
+        Scanner s=new Scanner(System.in);
+        System.out.println("Enter number of elements: ");
+        int n=s.nextInt();
+        int arr[]=new int[5];
+        System.out.println("Enter Elements: ");4
+        for(int i=0;i<n;i++){
+            arr[i]=s.nextInt();
+        }
+        System.out.println("The number are.....");
+        for(int i=0;i<n;i++){
+            System.out.println(" "+arr[i]);
+        }
+    }
+}
